@@ -1,0 +1,2 @@
+Code accompanying the article "Structure-Preserving Data-Driven Identification of Port-Hamiltonian Differential-Algebraic Systems" by
+Tom Zwerschke, Matthias Ehrhardt, Michael Günther, Claudia Totzeck (University of Wuppertal).
